@@ -1,70 +1,6 @@
 {
- "updated_at": "2026-11-29T22:57+00:00",
+ "updated_at": "2026-11-30T19:53+00:00",
  "games": [
-  {
-   "date": "2026-11-29",
-   "time": "09:30",
-   "venue": "Pav. Penha",
-   "venue_raw": "Pavilhão Municipal da Penha",
-   "home": {
-    "text": "BONJOANENSES",
-    "sponsor": "",
-    "raw": "Os Bonjoanenses"
-   },
-   "away": {
-    "text": "SUB14 M",
-    "sponsor": "FARMÁCIA PROGRESSO",
-    "raw": "GCO \"FARMÁCIA PROGRESSO\""
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "11:30",
-   "venue": "Pav. Beja",
-   "venue_raw": "Pavilhão Municipal Beja",
-   "home": {
-    "text": "BEJA",
-    "sponsor": "",
-    "raw": "Beja Basket Clube"
-   },
-   "away": {
-    "text": "SUB14 F",
-    "sponsor": "",
-    "raw": "Ginásio C.O."
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "11:30",
-   "venue": "Pav. GCO",
-   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
-   "home": {
-    "text": "SUB18 F",
-    "sponsor": "CLUBEHOUSEMEDIA",
-    "raw": "Ginásio \"CLUBEHOUSEMEDIA\""
-   },
-   "away": {
-    "text": "TAVIRA",
-    "sponsor": "",
-    "raw": "CB Tavira"
-   }
-  },
-  {
-   "date": "2026-11-29",
-   "time": "17:00",
-   "venue": "Pav. Boavista",
-   "venue_raw": "Pavilhão Desportivo da Boavista",
-   "home": {
-    "text": "PORTIMONENSE B",
-    "sponsor": "",
-    "raw": "Portimonense SC \"B\""
-   },
-   "away": {
-    "text": "SUB18 M B",
-    "sponsor": "BIC",
-    "raw": "Ginásio \"BIC\" B"
-   }
-  },
   {
    "date": "2026-12-01",
    "time": "16:30",
@@ -92,9 +28,9 @@
     "raw": "Ginásio \"BIC\" A"
    },
    "away": {
-    "text": "BONJOANENSES",
+    "text": "CFBF / MATEMATIVERSO",
     "sponsor": "",
-    "raw": "Os Bonjoanenses"
+    "raw": "CFBF / Matemativerso"
    }
   },
   {
@@ -540,9 +476,25 @@
     "raw": "Ginásio C.O. \"B\""
    },
    "away": {
-    "text": "BONJOANENSES",
+    "text": "BONJOANENSES ROLEAR MAIS",
     "sponsor": "",
-    "raw": "Os Bonjoanenses"
+    "raw": "Bonjoanenses Rolear Mais"
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "time": "20:15",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB18 F",
+    "sponsor": "CLUBEHOUSEMEDIA",
+    "raw": "Ginásio \"CLUBEHOUSEMEDIA\""
+   },
+   "away": {
+    "text": "IMORTAL",
+    "sponsor": "",
+    "raw": "Imortal ALGAREXPERIENCE"
    }
   },
   {
