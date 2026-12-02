@@ -1,38 +1,6 @@
 {
- "updated_at": "2026-11-30T19:53+00:00",
+ "updated_at": "2026-12-02T03:52+00:00",
  "games": [
-  {
-   "date": "2026-12-01",
-   "time": "16:30",
-   "venue": "Pav. GCO",
-   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
-   "home": {
-    "text": "SUB14 M",
-    "sponsor": "FARMÁCIA PROGRESSO",
-    "raw": "GCO \"FARMÁCIA PROGRESSO\""
-   },
-   "away": {
-    "text": "PORTIMONENSE A",
-    "sponsor": "",
-    "raw": "Portimonense SC \"A\""
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "time": "18:30",
-   "venue": "Pav. GCO",
-   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
-   "home": {
-    "text": "SUB18 M A",
-    "sponsor": "BIC",
-    "raw": "Ginásio \"BIC\" A"
-   },
-   "away": {
-    "text": "CFBF / MATEMATIVERSO",
-    "sponsor": "",
-    "raw": "CFBF / Matemativerso"
-   }
-  },
   {
    "date": "2026-12-05",
    "time": "09:30",
