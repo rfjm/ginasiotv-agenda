@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T08:35+00:00",
+ "updated_at": "2026-12-04T09:04+00:00",
  "games": [
   {
    "date": "2026-12-05",
@@ -148,8 +148,8 @@
   {
    "date": "2026-12-08",
    "time": "11:30",
-   "venue": "Pav. Farense",
-   "venue_raw": "Pavilhão do Sporting Clube Farense",
+   "venue": "Pav. Penha",
+   "venue_raw": "Pavilhão Municipal da Penha",
    "home": {
     "text": "FARENSE A",
     "sponsor": "",
@@ -543,6 +543,38 @@
     "text": "GINÁSIO",
     "sponsor": "EXZELLENZ",
     "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "time": "11:30",
+   "venue": "Esc Sec Barcelos",
+   "venue_raw": "Esc Sec Barcelos",
+   "home": {
+    "text": "BASQUETE BARCELOS",
+    "sponsor": "",
+    "raw": "Basquete Barcelos SANCAR"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB16 F",
+    "sponsor": "OPTICÁLIA",
+    "raw": "Ginásio \"OPTICÁLIA\""
+   },
+   "away": {
+    "text": "BEJA",
+    "sponsor": "",
+    "raw": "Beja Basket Clube"
    }
   }
  ]
