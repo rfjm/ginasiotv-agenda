@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:04+00:00",
+ "updated_at": "2026-12-04T23:38+00:00",
  "games": [
   {
    "date": "2026-12-05",
@@ -131,7 +131,7 @@
   },
   {
    "date": "2026-12-06",
-   "time": "17:00",
+   "time": "17:30",
    "venue": "Pav. Beja",
    "venue_raw": "Pavilhão Municipal Beja",
    "home": {
