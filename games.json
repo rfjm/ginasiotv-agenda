@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T20:26+00:00",
+ "updated_at": "2026-12-08T19:15+00:00",
  "games": [
   {
    "date": "2026-12-08",
@@ -431,6 +431,22 @@
     "text": "BEJA",
     "sponsor": "",
     "raw": "Beja Basket Clube"
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "time": "21:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB18 M A",
+    "sponsor": "BIC",
+    "raw": "Ginásio \"BIC\" A"
+   },
+   "away": {
+    "text": "FARENSE SISTEMA U",
+    "sponsor": "",
+    "raw": "SC Farense - Sistema U"
    }
   }
  ]
