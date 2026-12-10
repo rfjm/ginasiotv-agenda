@@ -1,22 +1,6 @@
 {
- "updated_at": "2026-12-09T21:56+00:00",
+ "updated_at": "2026-12-10T23:42+00:00",
  "games": [
-  {
-   "date": "2026-12-09",
-   "time": "21:30",
-   "venue": "Pav. GCO",
-   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
-   "home": {
-    "text": "GINÁSIO B",
-    "sponsor": "IBÉRICAFRIO",
-    "raw": "Ginásio B IBÉRICAFRIO"
-   },
-   "away": {
-    "text": "FARENSE",
-    "sponsor": "",
-    "raw": "SC Farense"
-   }
-  },
   {
    "date": "2026-12-12",
    "time": "09:30",
@@ -367,6 +351,134 @@
     "text": "FARENSE SISTEMA U",
     "sponsor": "",
     "raw": "SC Farense - Sistema U"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "09:30",
+   "venue": "Pav. Boavista",
+   "venue_raw": "Pavilhão Desportivo da Boavista",
+   "home": {
+    "text": "PORTIMONENSE A",
+    "sponsor": "",
+    "raw": "Portimonense SC \"A\""
+   },
+   "away": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "11:30",
+   "venue": "Pav. Farense",
+   "venue_raw": "Pavilhão do Sporting Clube Farense",
+   "home": {
+    "text": "FARENSE",
+    "sponsor": "",
+    "raw": "SC Farense"
+   },
+   "away": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "14:15",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB16 M",
+    "sponsor": "JPO ALUMÍNIOS",
+    "raw": "Ginásio \"JPO ALUMÍNIOS\""
+   },
+   "away": {
+    "text": "CBA",
+    "sponsor": "",
+    "raw": "CBA"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:30",
+   "venue": "Pav. Padre Amadeu Pinto",
+   "venue_raw": "Pavilhão Municipal Padre Amadeu Pinto",
+   "home": {
+    "text": "BSA-GALP",
+    "sponsor": "",
+    "raw": "BSA-GALP"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   },
+   "away": {
+    "text": "ACADÉMICA",
+    "sponsor": "",
+    "raw": "Académica"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:30",
+   "venue": "Pav. D. Bosco - Salesianos Évora",
+   "venue_raw": "Pavilhão D. Bosco - Salesianos Évora",
+   "home": {
+    "text": "SALESIANOS ÉVORA BIZ CENTER",
+    "sponsor": "",
+    "raw": "Salesianos Évora Biz Center"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:30",
+   "venue": "Pav. Francisco Neves",
+   "venue_raw": "Pavilhão Municipal Francisco Neves - Imortal",
+   "home": {
+    "text": "IMORTAL",
+    "sponsor": "",
+    "raw": "Imortal New Sound"
+   },
+   "away": {
+    "text": "SUB16 F",
+    "sponsor": "OPTICÁLIA",
+    "raw": "Ginásio \"OPTICÁLIA\""
+   }
+  },
+  {
+   "date": "2027-01-09",
+   "time": "17:00",
+   "venue": "Pav. Eduardo Mansinho - Tavira",
+   "venue_raw": "Pavilhão Municipal Dr. Eduardo Mansinho - Tavira",
+   "home": {
+    "text": "TAVIRA A",
+    "sponsor": "",
+    "raw": "CB Tavira \"A\""
+   },
+   "away": {
+    "text": "SUB16 M B",
+    "sponsor": "",
+    "raw": "Ginásio C.O. \"B\""
    }
   }
  ]
