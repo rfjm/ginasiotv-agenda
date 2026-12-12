@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:42+00:00",
+ "updated_at": "2026-12-12T00:05+00:00",
  "games": [
   {
    "date": "2026-12-12",
@@ -479,6 +479,54 @@
     "text": "SUB16 M B",
     "sponsor": "",
     "raw": "Ginásio C.O. \"B\""
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "time": "09:30",
+   "venue": "Pav. Farense",
+   "venue_raw": "Pavilhão do Sporting Clube Farense",
+   "home": {
+    "text": "FARENSE",
+    "sponsor": "",
+    "raw": "SC Farense"
+   },
+   "away": {
+    "text": "SUB18 F",
+    "sponsor": "CLUBEHOUSEMEDIA",
+    "raw": "Ginásio \"CLUBEHOUSEMEDIA\""
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "time": "09:30",
+   "venue": "Pav. Esc. Sec. Albufeira",
+   "venue_raw": "Pavilhão da Escola Secundária de Albufeira",
+   "home": {
+    "text": "CBA",
+    "sponsor": "",
+    "raw": "CBA"
+   },
+   "away": {
+    "text": "SUB14 M",
+    "sponsor": "FARMÁCIA PROGRESSO",
+    "raw": "GCO \"FARMÁCIA PROGRESSO\""
+   }
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
+   "venue": "Pav. Eduardo Mansinho - Tavira",
+   "venue_raw": "Pavilhão Municipal Dr. Eduardo Mansinho - Tavira",
+   "home": {
+    "text": "TAVIRA",
+    "sponsor": "",
+    "raw": "CB Tavira"
+   },
+   "away": {
+    "text": "SUB18 M B",
+    "sponsor": "BIC",
+    "raw": "Ginásio \"BIC\" B"
    }
   }
  ]
