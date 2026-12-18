@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T20:53+00:00",
+ "updated_at": "2026-12-18T13:34+00:00",
  "games": [
   {
    "date": "2026-12-18",
@@ -323,6 +323,38 @@
   },
   {
    "date": "2027-01-16",
+   "time": "09:30",
+   "venue": "Pav. Albufeira 2",
+   "venue_raw": "Pavilhão Desportivo Albufeira 2",
+   "home": {
+    "text": "IMORTAL",
+    "sponsor": "",
+    "raw": "IMORTAL AOC"
+   },
+   "away": {
+    "text": "MINI12 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "BONJOANENSES",
+    "sponsor": "",
+    "raw": "Os Bonjoanenses"
+   }
+  },
+  {
+   "date": "2027-01-16",
    "time": "11:30",
    "venue": "Pav. GCO",
    "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
@@ -355,6 +387,22 @@
   },
   {
    "date": "2027-01-16",
+   "time": "14:15",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "FARENSE",
+    "sponsor": "",
+    "raw": "Farense"
+   }
+  },
+  {
+   "date": "2027-01-16",
    "time": "15:00",
    "venue": "Pav. Acácio Rosa",
    "venue_raw": "Pavilhão Acácio Rosa",
@@ -367,6 +415,646 @@
     "text": "GINÁSIO",
     "sponsor": "EXZELLENZ",
     "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-01-16",
+   "time": "15:00",
+   "venue": "Pav. Acácio Rosa",
+   "venue_raw": "Pavilhão Acácio Rosa",
+   "home": {
+    "text": "BELENENSES",
+    "sponsor": "",
+    "raw": "Belenenses"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "time": "09:30",
+   "venue": "Pav. Esc. Laura Ayres",
+   "venue_raw": "Pavilhão Escola Sec.Dra. Laura Ayres",
+   "home": {
+    "text": "TUBARÕES",
+    "sponsor": "",
+    "raw": "CBQ Tubarões"
+   },
+   "away": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "time": "09:30",
+   "venue": "Pav. Esc. Laura Ayres",
+   "venue_raw": "Pavilhão Escola Sec.Dra. Laura Ayres",
+   "home": {
+    "text": "TUBARÕES",
+    "sponsor": "",
+    "raw": "CBQ Tubarões"
+   },
+   "away": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB14 M",
+    "sponsor": "FARMÁCIA PROGRESSO",
+    "raw": "GCO \"FARMÁCIA PROGRESSO\""
+   },
+   "away": {
+    "text": "JUVENTUDE",
+    "sponsor": "",
+    "raw": "Juventude BC"
+   }
+  },
+  {
+   "date": "2027-01-17",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB14 M",
+    "sponsor": "FARMÁCIA PROGRESSO",
+    "raw": "GCO \"FARMÁCIA PROGRESSO\""
+   },
+   "away": {
+    "text": "JUVENTUDE",
+    "sponsor": "",
+    "raw": "Juventude BC"
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "MAIA",
+    "sponsor": "",
+    "raw": "Maia Basket"
+   }
+  },
+  {
+   "date": "2027-01-23",
+   "time": "18:30",
+   "venue": "Pav. Boavista",
+   "venue_raw": "Pavilhão Desportivo da Boavista",
+   "home": {
+    "text": "PORTIMONENSE",
+    "sponsor": "",
+    "raw": "Portimonense SC"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:00",
+   "venue": "Pav. José de Sousa Pires",
+   "venue_raw": "Pavilhão Municipal Dr. José de Sousa Pires",
+   "home": {
+    "text": "GAVIÕES DE SÃO BRÁS",
+    "sponsor": "",
+    "raw": "Gaviões de São Brás Clube"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:00",
+   "venue": "Pav. Escola D.Paio Peres Correia",
+   "venue_raw": "Pavilhão Escola D.Paio Peres Correia",
+   "home": {
+    "text": "TAVIRA",
+    "sponsor": "",
+    "raw": "CB Tavira"
+   },
+   "away": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "OS BONJOANENSES FRIAVAC",
+    "sponsor": "",
+    "raw": "Os Bonjoanenses Friavac"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "09:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "MINI12 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "BONJOANENSES",
+    "sponsor": "",
+    "raw": "Os Bonjoanenses"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "CBA",
+    "sponsor": "",
+    "raw": "CBA FCC EQ HOTELEIROS"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "14:30",
+   "venue": "Pav. Angra do Heroísmo",
+   "venue_raw": "Pavilhão Municipal de Angra do Heroísmo",
+   "home": {
+    "text": "LUSITÂNIA",
+    "sponsor": "",
+    "raw": "SC Lusitânia"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   },
+   "away": {
+    "text": "QUINTA DOS LOMBOS B",
+    "sponsor": "",
+    "raw": "Quinta dos Lombos B"
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "GDR ANDRÉ DE RESENDE",
+    "sponsor": "",
+    "raw": "GDR André de Resende"
+   }
+  },
+  {
+   "date": "2027-02-06",
+   "time": "11:30",
+   "venue": "Pav. Portimão",
+   "venue_raw": "Pavilhão Gimnodesportivo de Portimão",
+   "home": {
+    "text": "PORTIMONENSE A",
+    "sponsor": "",
+    "raw": "Portimonense SC \"A\""
+   },
+   "away": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-02-06",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "FC BARREIRENSE",
+    "sponsor": "",
+    "raw": "FC Barreirense"
+   }
+  },
+  {
+   "date": "2027-02-07",
+   "time": "16:30",
+   "venue": "Pav. Carlos Alberto Carvalho",
+   "venue_raw": "Pavilhão Carlos Alberto Carvalho",
+   "home": {
+    "text": "SIMECQ",
+    "sponsor": "",
+    "raw": "SIMECQ"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-02-13",
+   "time": "15:00",
+   "venue": "Parque das Camélias",
+   "venue_raw": "Parque das Camélias",
+   "home": {
+    "text": "VASCO DA GAMA",
+    "sponsor": "",
+    "raw": "SC Vasco da Gama"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-02-13",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   },
+   "away": {
+    "text": "OLIVAIS",
+    "sponsor": "",
+    "raw": "Olivais FC"
+   }
+  },
+  {
+   "date": "2027-02-20",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "SANGALHOS",
+    "sponsor": "",
+    "raw": "Sangalhos DC / CRB"
+   }
+  },
+  {
+   "date": "2027-02-20",
+   "time": "17:00",
+   "venue": "Pav. Reguengos - Arq. Rosado Correia",
+   "venue_raw": "Pavilhão Municipal Reguengos - Arq. Rosado Correia",
+   "home": {
+    "text": "MONSARAZ",
+    "sponsor": "",
+    "raw": "ASC/BVRM - Monsaraz"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-02-21",
+   "time": "15:00",
+   "venue": "Pav. Arquiteto Gomes Pereira",
+   "venue_raw": "Pavilhão Arquiteto Gomes Pereira",
+   "home": {
+    "text": "SPORT ALGÉS E DAFUNDO",
+    "sponsor": "",
+    "raw": "Sport Algés e Dafundo"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   }
+  },
+  {
+   "date": "2027-02-26",
+   "time": "21:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "IMORTAL",
+    "sponsor": "",
+    "raw": "Imortal PNEU RÁPIDO"
+   }
+  },
+  {
+   "date": "2027-02-27",
+   "time": "15:00",
+   "venue": "Pav. Fidelidade",
+   "venue_raw": "Pavilhão Fidelidade",
+   "home": {
+    "text": "BENFICA B",
+    "sponsor": "",
+    "raw": "SL Benfica B"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-03-05",
+   "time": "20:30",
+   "venue": "Pav. Penha",
+   "venue_raw": "Pavilhão Municipal da Penha",
+   "home": {
+    "text": "BONJOANENSES",
+    "sponsor": "",
+    "raw": "CF Os Bonjoanenses Faro"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-03-06",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "ILLIABUM",
+    "sponsor": "",
+    "raw": "ILLIABUM CLUBE/MARGRES"
+   }
+  },
+  {
+   "date": "2027-03-10",
+   "time": "21:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "TUBARÕES",
+    "sponsor": "",
+    "raw": "CBQ Tubarões"
+   }
+  },
+  {
+   "date": "2027-03-13",
+   "time": "16:00",
+   "venue": "Pav. Multidesportos Mário Mexia",
+   "venue_raw": "Pavilhão Multidesportos Dr. Mário Mexia",
+   "home": {
+    "text": "ACADÉMICA",
+    "sponsor": "",
+    "raw": "Académica Efapel"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-03-20",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "QUELUZ",
+    "sponsor": "",
+    "raw": "Clube Basket Queluz"
+   }
+  },
+  {
+   "date": "2027-03-21",
+   "time": "15:00",
+   "venue": "Nave Desp. Ferragudo",
+   "venue_raw": "Nave Desportiva de Ferragudo",
+   "home": {
+    "text": "FERRAGUDO",
+    "sponsor": "",
+    "raw": "ACD Ferragudo"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-03-27",
+   "time": "18:00",
+   "venue": "Pav. Prof Luís de Carvalho",
+   "venue_raw": "Pavilhão Municipal Prof Luís de Carvalho",
+   "home": {
+    "text": "GALITOS BARREIRO",
+    "sponsor": "",
+    "raw": "Galitos Barreiro ACEDE"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-04-10",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "SAMPAENSE",
+    "sponsor": "",
+    "raw": "Sampaense INSPECENTRO"
+   }
+  },
+  {
+   "date": "2027-04-10",
+   "time": "18:45",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "BEJA",
+    "sponsor": "",
+    "raw": "Beja Basket Clube"
+   }
+  },
+  {
+   "date": "2027-04-16",
+   "time": "21:00",
+   "venue": "Pav. Farense",
+   "venue_raw": "Pavilhão do Sporting Clube Farense",
+   "home": {
+    "text": "FARENSE",
+    "sponsor": "",
+    "raw": "SC Farense"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-04-17",
+   "time": "15:00",
+   "venue": "Pav. Clube dos Galitos",
+   "venue_raw": "Pavilhão do Clube dos Galitos",
+   "home": {
+    "text": "GALITOS",
+    "sponsor": "",
+    "raw": "Galitos HELIFLEX"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-04-24",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "BASQUETE BARCELOS",
+    "sponsor": "",
+    "raw": "Basquete Barcelos SANCAR"
+   }
+  },
+  {
+   "date": "2027-04-24",
+   "time": "18:45",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "SALESIANOS ÉVORA BIZ CENTER",
+    "sponsor": "",
+    "raw": "Salesianos Évora Biz Center"
+   }
+  },
+  {
+   "date": "2027-05-01",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   },
+   "away": {
+    "text": "BSA-GALP",
+    "sponsor": "",
+    "raw": "BSA-GALP"
+   }
+  },
+  {
+   "date": "2027-05-08",
+   "time": "15:00",
+   "venue": "Pav. Caniço",
+   "venue_raw": "Pavilhão do Caniço",
+   "home": {
+    "text": "GALOMAR",
+    "sponsor": "",
+    "raw": "AD Galomar"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
    }
   }
  ]
