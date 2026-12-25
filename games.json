@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T21:46+00:00",
+ "updated_at": "2026-12-25T14:28+00:00",
  "games": [
   {
    "date": "2027-01-03",
@@ -431,6 +431,54 @@
     "text": "MINI12 M",
     "sponsor": "",
     "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:00",
+   "venue": "Pav. José de Sousa Pires",
+   "venue_raw": "Pavilhão Municipal Dr. José de Sousa Pires",
+   "home": {
+    "text": "GAVIÕES DE SÃO BRÁS",
+    "sponsor": "",
+    "raw": "Gaviões de São Brás Clube"
+   },
+   "away": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:00",
+   "venue": "Pav. Escola D.Paio Peres Correia",
+   "venue_raw": "Pavilhão Escola D.Paio Peres Correia",
+   "home": {
+    "text": "TAVIRA",
+    "sponsor": "",
+    "raw": "CB Tavira"
+   },
+   "away": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   }
+  },
+  {
+   "date": "2027-01-24",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "SUB14 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "OS BONJOANENSES FRIAVAC",
+    "sponsor": "",
+    "raw": "Os Bonjoanenses Friavac"
    }
   },
   {
