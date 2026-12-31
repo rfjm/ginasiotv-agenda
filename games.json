@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T23:35+00:00",
+ "updated_at": "2026-12-31T15:00+00:00",
  "games": [
   {
    "date": "2027-01-03",
@@ -435,6 +435,38 @@
   },
   {
    "date": "2027-01-30",
+   "time": "09:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "MINI12 F",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "BONJOANENSES",
+    "sponsor": "",
+    "raw": "Os Bonjoanenses"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "11:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "MINI12 M",
+    "sponsor": "",
+    "raw": "Ginásio C.O."
+   },
+   "away": {
+    "text": "CBA",
+    "sponsor": "",
+    "raw": "CBA FCC EQ HOTELEIROS"
+   }
+  },
+  {
+   "date": "2027-01-30",
    "time": "11:30",
    "venue": "Pav. GCO",
    "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
@@ -463,6 +495,38 @@
     "text": "GINÁSIO",
     "sponsor": "ANTRIX",
     "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "14:30",
+   "venue": "Pav. Angra do Heroísmo",
+   "venue_raw": "Pavilhão Municipal de Angra do Heroísmo",
+   "home": {
+    "text": "LUSITÂNIA",
+    "sponsor": "",
+    "raw": "SC Lusitânia"
+   },
+   "away": {
+    "text": "GINÁSIO",
+    "sponsor": "ANTRIX",
+    "raw": "Ginásio ANTRIX"
+   }
+  },
+  {
+   "date": "2027-01-30",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO",
+    "sponsor": "EXZELLENZ",
+    "raw": "Ginásio EXZELLENZ"
+   },
+   "away": {
+    "text": "QUINTA DOS LOMBOS B",
+    "sponsor": "",
+    "raw": "Quinta dos Lombos B"
    }
   },
   {
