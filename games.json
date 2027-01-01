@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T22:27+00:00",
+ "updated_at": "2027-01-01T15:31+00:00",
  "games": [
   {
    "date": "2027-01-03",
@@ -543,6 +543,22 @@
     "text": "QUINTA DOS LOMBOS B",
     "sponsor": "",
     "raw": "Quinta dos Lombos B"
+   }
+  },
+  {
+   "date": "2027-01-31",
+   "time": "16:30",
+   "venue": "Pav. GCO",
+   "venue_raw": "Pavilhão do Ginásio Clube Olhanense",
+   "home": {
+    "text": "GINÁSIO B",
+    "sponsor": "IBÉRICAFRIO",
+    "raw": "Ginásio B IBÉRICAFRIO"
+   },
+   "away": {
+    "text": "GDR ANDRÉ DE RESENDE",
+    "sponsor": "",
+    "raw": "GDR André de Resende"
    }
   },
   {
